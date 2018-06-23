@@ -8,6 +8,8 @@ context.send(
 ): void;
 ```
 
+Where objectName is the name of an object in your scene; methodName is the name of a method in the script, currently attached to that object. When you've created a new UnityEvent, you can call the 'emit' function to fire it into Unity. You can pass an optional parameter value.
+
 ```js
 import React, { Component } from "react";
 import Unity, { UnityContent } from "react-unity-webgl";
