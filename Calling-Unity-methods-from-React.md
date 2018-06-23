@@ -5,24 +5,25 @@ context.send(gameObjectName: string, methodName: String, parameter?: any): void;
 ```
 
 ```js
-import React from "react";
-import { UnityEvent } from "react-unity-webgl";
+import React, { Component } from "react";
+import Unity, { UnityContent } from "react-unity-webgl";
 
-export class App extends React.Component {
-  constructor() {
-    this.spawnEnemies = new UnityEvent("SpawnBehaviour", "SpawnEnemies");
-  }
-  onClickSpawnEnemies(count) {
-    if (this.spawnEnemies.canEmit() === true) 
-     this.spawnEnemies.emit(count);
-  }
-  render() {
-    return (
-      <div onClick={this.onClickSpawnEnemies.bind(this, 5)}>
-        Click to Spawn 5 Enemies
-      </div>
+export default class App extends Component {
+  constructor(props) {
+    super(props);
+    this.unityContent = new UnityContent(
+      "Public/Build/myGame.json",
+      "Public/Build/UnityLoader.js"
     );
+  }
+
+  componentDidMount() {
+    this.unityContent.send("controller", "SpawnEnemies", 1000);
+    this.unityContent.send("controller", "GameReady");
+  }
+
+  render() {
+    return  <Unity unityContent={this.unityContent} />;
   }
 }
 ```
-
