@@ -1,7 +1,11 @@
 Sometimes you need to send some data or notification to the Unity script from the browser’s JavaScript. The recommended way of doing it is to call methods on GameObjects in your content. To get started import the class UnityEvent from react-unity-webgl.
 
 ```js
-context.send(gameObjectName: string, methodName: String, parameter?: any): void;
+context.send(
+  gameObjectName: string, 
+  methodName: String, 
+  parameter?: any
+): void;
 ```
 
 ```js
@@ -9,6 +13,7 @@ import React, { Component } from "react";
 import Unity, { UnityContent } from "react-unity-webgl";
 
 export default class App extends Component {
+
   constructor(props) {
     super(props);
     this.unityContent = new UnityContent(
@@ -18,12 +23,29 @@ export default class App extends Component {
   }
 
   componentDidMount() {
-    this.unityContent.send("controller", "SpawnEnemies", 1000);
-    this.unityContent.send("controller", "GameReady");
+    this.unityContent.send("SpawnBehaviour", "SpawnEnemies", 1000);
+    this.unityContent.send("SpawnBehaviour", "GameReady");
   }
 
   render() {
     return  <Unity unityContent={this.unityContent} />;
+  }
+}
+```
+
+While in Unity the following script is attached the a game object named 'SpawnBehaviour'.
+
+```cs
+using UnityEngine;
+
+public class SpawnController: MonoBehaviour {
+
+  public void SpawnEnemies (int count) {
+    Debug.Log (string.Format ("Spawning {0} enemies", count));
+  }
+
+  public void GameReady () {
+    Debug.Log ("Game is ready!");
   }
 }
 ```
