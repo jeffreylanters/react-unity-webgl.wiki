@@ -1,1 +1,1 @@
-React Unity WebGL
+React Unity WebGL by Jeffrey Lanters
