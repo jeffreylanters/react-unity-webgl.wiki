@@ -38,7 +38,9 @@ export class App extends React.Component {
   render() {
 
     // Finally render the Unity component and pass 
-    // the Unity content through the props.
+    // the Unity content through the props. Along
+    // with a loading progression text to inform
+    // the user how fare the app is loaded.
 
     return (
       <div>
