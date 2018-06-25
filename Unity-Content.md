@@ -18,8 +18,7 @@ An optional third overload can contain additional [Unity Config](https://github.
 ```js
 let unityContent = new UnityContent(
   "MyGame/Build.json",
-  "MyGame/UnityLoader.js",
-  {
+  "MyGame/UnityLoader.js", {
     modules: { },
     unityVersion: UnityVersion.UNITY_2017
   }
