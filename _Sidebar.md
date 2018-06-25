@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/jeffreylanters/react-unity-webgl/master/resources/readme/logo.png" width="100%"></br></br>
+<img src="https://raw.githubusercontent.com/jeffreylanters/react-unity-webgl/master/wiki/resources/logo.png" width="100%"></br></br>
 
 [Quick Start Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)<br/>
 [Communication Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-Guide)<br/>
