@@ -3,9 +3,9 @@
 
 Props
 
-- [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/blob/master/wiki/props-unity-content.md)
-- [Class Name](https://github.com/jeffreylanters/react-unity-webgl/blob/master/wiki/props-class-name.md)
-- [Width and Height](https://github.com/jeffreylanters/react-unity-webgl/blob/master/wiki/props-width-and-height.md)
+- [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/wiki/Props:-Unity-Content)
+- [Class Name](https://github.com/jeffreylanters/react-unity-webgl/wiki/Props:-Class-name)
+- [Width and Height](https://github.com/jeffreylanters/react-unity-webgl/wiki/Props:-Width-and-height)
 
 Unity Config
 
