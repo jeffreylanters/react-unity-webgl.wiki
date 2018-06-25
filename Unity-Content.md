@@ -11,20 +11,6 @@ let unityContent = new UnityContent(
 );
 ```
 
-## Optional Config
-
-An optional third overload can contain additional [Unity Config](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Config) object. An implementation could look something like:
-
-```js
-let unityContent = new UnityContent(
-  "MyGame/Build.json",
-  "MyGame/UnityLoader.js", {
-    modules: { },
-    unityVersion: UnityVersion.UNITY_2017
-  }
-);
-```
-
 ## Adding event systems
 
 You can add event system to each Unity Content object. These [event systems](https://github.com/jeffreylanters/react-unity-webgl/wiki/Event-System) can listen to events emitted by your Unity applications [JSLib](https://github.com/jeffreylanters/react-unity-webgl/wiki/Event-System) or by any of the [Build in events](https://github.com/jeffreylanters/react-unity-webgl/wiki/Event-System). Click [here](https://github.com/jeffreylanters/react-unity-webgl/wiki/Event-System) to learn more about event systems. An implementation could look something like:
@@ -58,3 +44,16 @@ unityContent.setFullscreen(true);
 unityContent.setFullscreen(false);
 ```
 
+## Optional Config
+
+An optional third overload can contain additional [Unity Config](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Config) object. An implementation could look something like:
+
+```js
+let unityContent = new UnityContent(
+  "MyGame/Build.json",
+  "MyGame/UnityLoader.js", {
+    modules: { },
+    unityVersion: UnityVersion.UNITY_2017
+  }
+);
+```
