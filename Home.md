@@ -1,1 +1,1 @@
-Welcome to the react-unity-webgl wiki!
+Welcome to the react-unity-webgl documentation. Please use the side bar on the right to navigate or read the [quick start guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-start-guide).
