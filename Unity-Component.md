@@ -12,9 +12,9 @@ Once you've created your Unity Content you can pass it on the props of your Unit
 
 ### Height and Weight
 
-The default size is 800px width to 600px height. You can easily overrule them by passing the following props. The height and width properties are used to set the height and width of an element. 
+The default size is 800px width to 600px height. You can easily overrule them by passing the following props. The height and width properties are used to set the height and width of the wrapper element. 
 
-The height and width can be set to auto (this is default. Means that the browser calculates the height and width), or be specified in length values, like px, cm, etc., or in percent of the containing block. Note that the height and width properties do not include padding, borders, or margins; they set the height/width of the area inside the padding, border, and margin of the element!
+The height and width can be set to auto (Means that the browser calculates the height and width), or be specified in length values, like px, cm, etc., or in percent of the containing block. Note that the height and width properties do not include padding, borders, or margins; they set the height/width of the area inside the padding, border, and margin of the element!
 
 ```jsx
 <Unity unityContent={unityContent} height="100%" width="950px" />
