@@ -38,3 +38,16 @@ let unityContent = new UnityContent(
   }
 );
 ```
+
+## ID
+
+The ID is currently unused but could be used in future releases. An implementation could look something like:
+
+```js
+let unityContent = new UnityContent(
+  "MyGame/Build.json",
+  "MyGame/UnityLoader.js", {
+    id: "MyGame"
+  }
+);
+```
