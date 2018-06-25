@@ -1,4 +1,4 @@
-🏎 [Quick Start Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick Start Guide)
+[🏎 Quick Start Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)
 
 Objects
 
