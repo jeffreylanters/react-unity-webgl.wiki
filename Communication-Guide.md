@@ -26,9 +26,9 @@ export class App extends React.Component {
 
   onClick() {
 
-    // this function sends a message to your a game 
-    // object named "SpawnController" to the public
-    // method "SpawnEnemies" with a value of "10".
+    // this function sends a message to a game object 
+    // named "SpawnController" to the public method
+    // "SpawnEnemies" with a value of "10".
 
     this.unityContent.sendMessage(
       "SpawnController", 
@@ -52,6 +52,8 @@ export class App extends React.Component {
   }
 }
 ```
+
+<br/><br/><br/>
 
 # Sending Messages from Unity to React
 
