@@ -2,7 +2,7 @@
 
 - [Communication from React to Unity](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-from-React-to-Unity)
 
-## Send messages back from Unity to your React application
+## Send messages from Unity to your React application
 
 - [Communication from Unity to React](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-from-Unity-to-React)
 
