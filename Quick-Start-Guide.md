@@ -1,7 +1,7 @@
 # Simple implementation
 
 ```js
-// Get starting by create a new React 
+// Get started by creating a new React 
 // component and importing the libraries!
 
 import React from "react";
