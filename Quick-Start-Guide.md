@@ -22,6 +22,7 @@ export class App extends React.Component {
   }
 
   render() {
+
     // Finally render the Unity component and pass 
     // the Unity content through the props.
 
