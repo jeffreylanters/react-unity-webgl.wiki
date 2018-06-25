@@ -7,7 +7,7 @@ Welcome to the React Unity WebGL documentation. I've put a lot of work into this
 **&Lt;**
 [**Quick Start Guide**](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide) &middot;
 [**Communication**](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication) &middot;
-[**Events**](https://github.com/jeffreylanters/react-unity-webgl/wiki/Events) &middot;
+[**Events**](https://github.com/jeffreylanters/react-unity-webgl/wiki/Events)
 **&Gt;**
 
 <span style="color:#f6f8fa">Made with <span style="color:#ec4746">&hearts;</span> by Jeffrey Lanters</span>
