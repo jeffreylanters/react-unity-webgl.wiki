@@ -1,0 +1,1 @@
+The Unity Component renders your Unity Player. The player can be configured with an [Unity Component](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Component) object.
