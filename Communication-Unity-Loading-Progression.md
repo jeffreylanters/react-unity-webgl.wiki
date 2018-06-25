@@ -21,7 +21,7 @@ export class App extends React.Component {
     );
 
     // Create a new listener for our progression Event.
-    // While the Unity content is loading, it will
+    // While the Unity player is loading, it will
     // constantly keep telling us the progression.
 
     this.unityContent.on("progress", progression => {
