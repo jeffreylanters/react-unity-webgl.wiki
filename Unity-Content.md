@@ -24,3 +24,16 @@ let unityContent = new UnityContent(
   }
 );
 ```
+
+## Adding event systems
+
+You can add event system to each Unity Content object. These event systems can listen to events emitted by your Unity applications JSLib or by any of the Build in events. An implementation could look something like:
+
+```js
+unityContent.on("GameOver", score => {
+  this.setState({
+    gameOver: true,
+    score: score
+  });
+});
+```
