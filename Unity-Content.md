@@ -11,14 +11,6 @@ let unityContent = new UnityContent(
 );
 ```
 
-## Passing it to your component
-
-Once you've created your Unity Content you can pass it on the props of your [Unity Component](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Component). An implementation could look something like:
-
-```jsx
-<Unity unityContent={unityContent} />
-```
-
 ## Optional Config
 
 An optional third overload can contain additional [Unity Config](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Config) object. An implementation could look something like:
