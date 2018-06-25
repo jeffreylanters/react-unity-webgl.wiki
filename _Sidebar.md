@@ -1,6 +1,7 @@
-[🏎 Quick Start Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)
+[Quick Start Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)
+[Communication](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)
 
-Objects
+Object References
 
 - [Unity Component](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Component)
 - [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Content)
