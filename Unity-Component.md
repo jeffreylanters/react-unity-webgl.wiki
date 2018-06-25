@@ -1,4 +1,4 @@
-The Unity Component renders your Unity Player. The player can be configured with an [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Content) object.
+The Unity Component renders your Unity Player. The player can be configured with an [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Content) object. This allows you to create multiple Unity components all over your application and control them individually.
 
 ## Assigning the Unity Content
 
