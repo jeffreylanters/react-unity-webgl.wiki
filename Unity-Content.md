@@ -37,3 +37,14 @@ unityContent.on("GameOver", score => {
   });
 });
 ```
+
+## Sending messages to your Unity content
+
+The unity content object also allows you to send messages back to your Unity player. The first paramater contains the name of the game object you want to send your message to. The seconds parameter contains the name of the **public** method attached to the game object. 
+
+These message can contain an optional value to take full control of the two-way communication. You can read more about parameters and [JavaScript to Unityscript types here](https://github.com/jeffreylanters/react-unity-webgl/wiki/JavaScript-to-UnityScript-types). An implementation could look something like:
+
+```js
+unityContent.send("SpawnController", "StartGame");
+unityContent.send("SpawnController", "SpawnEnemies", 100);
+```
