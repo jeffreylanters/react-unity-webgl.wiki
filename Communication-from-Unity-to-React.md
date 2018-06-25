@@ -1,3 +1,5 @@
+JavaScript example:
+
 ```js
 // Get started by creating a new React 
 // component and importing the libraries!
