@@ -10,3 +10,8 @@ Object References
 - [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Content)
 - [Unity Config](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Config)
 - [Unity Loader](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Loader)
+
+Other
+
+- [JavaScript to UnityScript types](https://github.com/jeffreylanters/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)
+- [Contributing](https://github.com/jeffreylanters/react-unity-webgl/wiki/Contributing)
