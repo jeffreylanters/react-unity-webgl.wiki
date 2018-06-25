@@ -1,4 +1,4 @@
-# Time to get you on the right way!
+Time to give you a push in the right direction!
 
 ```js
 // Get starting by create a new React component and importing the libraries!
