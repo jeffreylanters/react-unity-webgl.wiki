@@ -1,3 +1,6 @@
+- [Sending messages from React to Unity](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-React-to-Unity)
+- [Sending messages from Unity to React](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-Unity-to-React)
+
 # Sending Messages from React to Unity
 
 ```js
