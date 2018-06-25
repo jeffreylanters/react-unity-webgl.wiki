@@ -1,1 +1,1 @@
-React Unity WebGL by Jeffrey Lanters
+Made with &hearts; by Jeffrey Lanters
