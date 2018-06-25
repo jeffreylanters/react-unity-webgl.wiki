@@ -76,7 +76,7 @@ Finally, to trigger to event within your CSharp code. We have to import the JSLi
 ```cs
 using UnityEngine;
 
-public class MenuController: MonoBehaviour {
+public class GameController : MonoBehaviour {
 
   // Import the JSLib as following. Make sure the
   // names match with the JSLib file we've just created.
