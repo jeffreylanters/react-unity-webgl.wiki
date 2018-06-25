@@ -13,5 +13,5 @@ Object References
 
 Other
 
-- [JavaScript to UnityScript types](https://github.com/jeffreylanters/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)
+- [Java- to UnityScript types](https://github.com/jeffreylanters/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)
 - [Contributing](https://github.com/jeffreylanters/react-unity-webgl/wiki/Contributing)
