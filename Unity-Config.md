@@ -11,7 +11,7 @@ let unityContent = new UnityContent(
 
 ## Modules
 
-The module object will overwrite the Unity modules.
+The module object will overwrite the Unity modules. An implementation could look something like:
 
 ```js
 let unityContent = new UnityContent(
@@ -26,7 +26,9 @@ let unityContent = new UnityContent(
 
 ## Unity Version
 
-There is a possibility that future releases of Unity need specific WebGL support. So I've give the option to pass your Unity Version so if some special treatment is needed, I exactly know which patches I should apply to your Unity project. See the [UnityVersions.ts](https://github.com/jeffreylanters/react-unity-webgl/blob/master/source/enums/UnityVersion.ts) file to all the available options.
+There is a possibility that future releases of Unity need specific WebGL support. So I've give the option to pass your Unity Version so if some special treatment is needed, I exactly know which patches I should apply to your Unity project. 
+
+Note that no implementations are currently made. See the [UnityVersions.ts](https://github.com/jeffreylanters/react-unity-webgl/blob/master/source/enums/UnityVersion.ts) file to all the available options. An implementation could look something like:
 
 ```js
 let unityContent = new UnityContent(
