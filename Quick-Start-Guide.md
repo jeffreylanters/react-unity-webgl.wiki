@@ -1,6 +1,7 @@
-A Quick start to get your on the right way! Get starting by create a new React component and importing the library!
+# Time to get you on the right way!
 
 ```js
+// Get starting by create a new React component and importing the libraries!
 import React from "react";
 import Unity, { UnityContent } from "react-unity-webgl";
 
