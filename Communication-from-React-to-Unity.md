@@ -1,4 +1,4 @@
-JavaScript example:
+## JavaScript Example
 
 ```js
 // Get started by creating a new React 
