@@ -1,4 +1,4 @@
-Time to give you a push in the right direction!
+# Simple implementation
 
 ```js
 // Get starting by create a new React 
