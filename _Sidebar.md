@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/jeffreylanters/react-unity-webgl/master/resources/readme/logo.png" width="100%"></br></br>
 
 [Quick Start Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)<br/>
-[Communication](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication)<br/>
+[Communication Event System](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-Event-System)<br/>
 
 Object References
 
