@@ -48,3 +48,13 @@ These message can contain an optional value to take full control of the two-way 
 unityContent.send("SpawnController", "StartGame");
 unityContent.send("SpawnController", "SpawnEnemies", 100);
 ```
+
+## Setting Fullscreen
+
+The Unity content object allows you to enable and disable the fullscreen mode of your application. Cursor locking (using Cursor.lockState) and full-screen mode are both supported in WebGL, implemented using the respective HTML5 APIs (Element.requestPointerLock and Element.requestFullscreen). These are supported in Firefox and Chrome. Safari cannot currently use full-screen and cursor locking. An implementation could look something like:
+
+```js
+unityContent.setFullscreen(true);
+unityContent.setFullscreen(false);
+```
+
