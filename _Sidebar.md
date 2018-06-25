@@ -1,6 +1,6 @@
-[Quick Start Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)
-[Communication](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)
-[Event System](https://github.com/jeffreylanters/react-unity-webgl/wiki/Event-System)
+[Quick Start Guide](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)<br/>
+[Communication](https://github.com/jeffreylanters/react-unity-webgl/wiki/Quick-Start-Guide)<br/>
+[Event System](https://github.com/jeffreylanters/react-unity-webgl/wiki/Event-System)<br/>
 
 Object References
 
