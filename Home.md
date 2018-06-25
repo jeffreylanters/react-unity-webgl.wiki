@@ -12,4 +12,4 @@ Welcome to the React Unity WebGL documentation. I've put a lot of work into this
 
 <span style="color:#f6f8fa">Made with <span style="color:#ec4746">&hearts;</span> by Jeffrey Lanters</span>
 
-</div></br></br>
+</div>
