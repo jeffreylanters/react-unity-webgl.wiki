@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jeffreylanters/react-unity-webgl/master/wiki/resources/logo.png" height="100px"></br>
+<img src="https://raw.githubusercontent.com/jeffreylanters/react-unity-webgl/master/.github/WIKI/logo.png" height="100px"></br>
 
 Welcome to the React Unity WebGL documentation. **I'm happy to announce version 7 of my library finally released!** I've put a lot of work into this library so if you've found any errors feel free to edit the documentation or create a pull request. To learn more about contributing please look at the contribution page on this wiki. Have a great day!
 
