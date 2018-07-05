@@ -1,12 +1,13 @@
 When contributing to this repository, please first discuss the change you wish to make via issue with the owners of this repository before making a change. Before commiting, please compile your code using npm run compile and open a pull request.
 
-> NOTE that the library is written in TypeScript, but will be transpiled to JavaScript so it will be available to both Java- and TypeScript users.
+**Before submitting a pull request,** please make sure the following is done:
 
-- Create a new branch for your contribution
-- Write in TypeScript and type everything
-- Document every method and variable in JSDocs
-- Compile with `npm run compile` before opening PR
-
-```sh
-$ npm run compile
-```
+- Fork [the repository](https://github.com/jeffreylanters/react-unity-webgl) and create your branch from `master`.
+- Run `npm install` in the repository root.
+- If you've fixed a bug or added code that should be tested, using the [test environment](https://github.com/jeffreylanters/react-unity-webgl-test).
+- Ensure the test suite passes using `npm test` on the library.
+- Ensure the test suite passes using `npm start` on the test environment and check if everything works.
+- Format your code with [prettier](https://github.com/prettier/prettier).
+- Make sure your code lints (`ts lint`).
+- Typecheck all of your changes and make sure JSDocs are provided.
+- If you haven't already, complete the CLA.
