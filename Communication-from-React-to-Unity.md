@@ -30,7 +30,7 @@ export class App extends React.Component {
     // named "SpawnController" to the public method
     // "SpawnEnemies" with a value of "10".
 
-    this.unityContent.sendMessage(
+    this.unityContent.send(
       "SpawnController", 
       "SpawnEnemies", 
       10
