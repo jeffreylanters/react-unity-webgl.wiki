@@ -9,6 +9,7 @@ Object References
 - [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Content)
 - [Unity Config](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Config)
   - [Modules](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Config#modules)
+  - [Adjust On Window Resize](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Config#adjust-on-window-resize-since-706)
 - [Unity Loader](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Loader)
 
 Other
