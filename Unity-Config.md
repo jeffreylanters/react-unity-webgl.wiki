@@ -24,8 +24,8 @@ let unityContent = new UnityContent(
 );
 ```
 
-## Adjust On Window Resize `since 7.0.6`
-Since the Unity canvas itself does not respond to the resizing of it's container the Unity component will do this for you. The canvas will be adjusted to the size of the parent element when the window is resized. Adjusting on window resize is **turned on by default**.
+## Adjust On Window Resize
+**`since 7.0.6`** Since the Unity canvas itself does not respond to the resizing of it's container the Unity component will do this for you. The canvas will be adjusted to the size of the parent element when the window is resized. Adjusting on window resize is turned on by default.
 
 ```js
 let unityContent = new UnityContent(
