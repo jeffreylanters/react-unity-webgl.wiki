@@ -2,7 +2,7 @@ The Unity Component renders your Unity Player. The player can be configured with
 
 ## Assigning the Unity Content
 
-Once you've created your Unity Content you can pass it on the props of your Unity Component. An implementation could look something like:
+Once you've created your [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Content) you can pass it on the props of your Unity Component. See the object reference for further details. An implementation could look something like:
 
 ```jsx
 <Unity unityContent={unityContent} />
