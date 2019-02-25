@@ -75,6 +75,7 @@ Finally, to trigger to event within your CSharp code. We have to import the JSLi
 
 ```cs
 using UnityEngine;
+using System.Runtime.InteropServices;
 
 public class GameController : MonoBehaviour {
 
