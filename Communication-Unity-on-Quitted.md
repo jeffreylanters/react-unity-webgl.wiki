@@ -21,8 +21,8 @@ export class App extends React.Component {
     );
 
     // Create a new listener for our on loaded Event.
-    // When the unity player is loaded, the event will
-    // fire.
+    // When the unity player is quitted and unloaded,
+    // the event will fire.
 
     this.unityContent.on("quitted", () => {
 
