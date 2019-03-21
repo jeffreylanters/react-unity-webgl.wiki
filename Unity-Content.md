@@ -53,7 +53,7 @@ let unityContent = new UnityContent(
   "MyGame/Build.json",
   "MyGame/UnityLoader.js", {
     modules: { },
-    unityVersion: UnityVersion.UNITY_2017
+    unityVersion: "2019.1"
   }
 );
 ```
