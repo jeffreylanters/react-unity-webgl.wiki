@@ -14,5 +14,4 @@ Other
 
 - [Java- to UnityScript types](https://github.com/jeffreylanters/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)
 - [TypeScript JavaScript](https://github.com/jeffreylanters/react-unity-webgl/wiki/Typescript-Javascript)
-- [Contributing](https://github.com/jeffreylanters/react-unity-webgl/wiki/Contributing)
-- [Development / testing](https://github.com/elraccoone/react-unity-webgl/wiki/Development-and-test-cycle)
+- [Contributing & Development](https://github.com/jeffreylanters/react-unity-webgl/wiki/Contributing)
