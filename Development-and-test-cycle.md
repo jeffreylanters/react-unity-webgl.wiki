@@ -1,5 +1,3 @@
-# Development and test cycle
-
 If you want to modify this package and iteratively test it in inside your application, use the following steps while you're inside the directory of your own application:
 
 ```sh
