@@ -12,7 +12,7 @@ When contributing to this repository, please first discuss the change you wish t
 - Typecheck all of your changes and make sure JSDocs are provided.
 - If you haven't already, complete the CLA.
 
-# Development and test cycle
+## Development and test cycle
 
 If you want to modify this package and iteratively test it in inside your application, use the following steps while you're inside the directory of your own application:
 
