@@ -46,7 +46,7 @@ See the [UnityVersions.ts](https://github.com/jeffreylanters/react-unity-webgl/b
 let unityContent = new UnityContent(
   "MyGame/Build.json",
   "MyGame/UnityLoader.js", {
-    unityVersion: "2019.1"
+    unityVersion: "2019.1.5"
   }
 );
 ```
