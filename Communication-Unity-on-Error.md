@@ -1,4 +1,4 @@
-**`since 7.1.5`** On Progress is emitted while the Unity players actual project ran into an error. This is most likely an error thrown by your code.
+**`since 7.1.5`** On Progress is emitted while the Unity players actual project ran into an error. This is most likely a runtime error.
 
 ## JavaScript Example
 
