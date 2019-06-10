@@ -1,3 +1,5 @@
+On Progress is emitted while the Unity player is being loaded. The parameter contains the percentage from 0 to 1.
+
 ## JavaScript Example
 
 ```js
