@@ -1,5 +1,6 @@
 ## JavaScript Example
 
+```js
 import React from "react";
 import Unity, { UnityContent } from "react-unity-webgl";
 
