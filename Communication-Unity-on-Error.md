@@ -39,7 +39,7 @@ export class App extends React.Component {
 
     return (
       <div>
-        {this.state. hasError === true
+        {this.state.hasError === true
           ? <div>{this.state.errorMessage}</div>
           : <Unity unityContent={this.unityContent} />
         }
