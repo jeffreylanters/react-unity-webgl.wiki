@@ -5,6 +5,4 @@
 ## Send messages from Unity to your React application
 
 - [Communication from Unity to React](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-from-Unity-to-React)
-
-## Built-in events
-[Read more...](https://github.com/elraccoone/react-unity-webgl/wiki/Built-in-events)
+- [Built-in events](https://github.com/elraccoone/react-unity-webgl/wiki/Built-in-events)
