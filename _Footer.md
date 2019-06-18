@@ -1,1 +1,1 @@
-Made with &hearts; by Jeffrey Lanters
+Made with &hearts; by Jeffrey Lanters — [support the project](https://paypal.me/jeffreylanters)
