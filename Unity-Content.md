@@ -1,8 +1,8 @@
-When rendering an [Unity Component](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Component), you have to specify which Unity build to run within the context. To do so you have to create an Unity Content object. Within the object you can specify various parameters to tell the component how to render, what to render and how to handle events.
+When rendering an [Unity Component](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Component), you have to specify which Unity build to run within the context. To do so you have to create an Unity Content object. Within the object you can specify various parameters to tell the component how to render, what to render and how to handle events.
 
 ## New UnityContent
 
-The most basic setup contains two strings, a path to the JSON source, and another one to your [Unity Loader](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Loader) JavaScript file. The paths are relative to the index.html file or your project so make sure you'll assign the correctly. An implementation could look something like:
+The most basic setup contains two strings, a path to the JSON source, and another one to your [Unity Loader](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Loader) JavaScript file. The paths are relative to the index.html file or your project so make sure you'll assign the correctly. An implementation could look something like:
 
 ```js
 let unityContent = new UnityContent(
@@ -13,7 +13,7 @@ let unityContent = new UnityContent(
 
 ## Adding events
 
-You can add event system to each Unity Content object. These events can listen to events emitted by your Unity applications JSLib or by any of the [Build in events](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-Guide#build-in-events). Click [here](https://github.com/jeffreylanters/react-unity-webgl/wiki/Communication-Guide) to learn more about event system. An implementation could look something like:
+You can add event system to each Unity Content object. These events can listen to events emitted by your Unity applications JSLib or by any of the [Build in events](https://github.com/elraccoone/react-unity-webgl/wiki/Communication-Guide#build-in-events). Click [here](https://github.com/elraccoone/react-unity-webgl/wiki/Communication-Guide) to learn more about event system. An implementation could look something like:
 
 ```js
 unityContent.on("GameOver", score => {
@@ -28,7 +28,7 @@ unityContent.on("GameOver", score => {
 
 The unity content object also allows you to send messages back to your Unity player. The first paramater contains the name of the game object you want to send your message to. The seconds parameter contains the name of the **public** method attached to the game object. 
 
-These message can contain an optional value to take full control of the two-way communication. You can read more about parameters and [JavaScript to Unityscript types here](https://github.com/jeffreylanters/react-unity-webgl/wiki/JavaScript-to-UnityScript-types). An implementation could look something like:
+These message can contain an optional value to take full control of the two-way communication. You can read more about parameters and [JavaScript to Unityscript types here](https://github.com/elraccoone/react-unity-webgl/wiki/JavaScript-to-UnityScript-types). An implementation could look something like:
 
 ```js
 unityContent.send("SpawnController", "StartGame");
@@ -46,7 +46,7 @@ unityContent.setFullscreen(false);
 
 ## Optional Config
 
-An optional third overload can contain additional [Unity Config](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Config) object. An implementation could look something like:
+An optional third overload can contain additional [Unity Config](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Config) object. An implementation could look something like:
 
 ```js
 let unityContent = new UnityContent(
