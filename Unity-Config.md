@@ -1,4 +1,4 @@
-When creating an [Unity Content](https://github.com/jeffreylanters/react-unity-webgl/wiki/Unity-Content) object, a third optional parameters is reserved for an Unity Config object. This object contains additional configuration for your content. An implementation could look something like:
+When creating an [Unity Content](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Content) object, a third optional parameters is reserved for an Unity Config object. This object contains additional configuration for your content. An implementation could look something like:
 
 ```js
 let unityContent = new UnityContent(
@@ -40,7 +40,7 @@ let unityContent = new UnityContent(
 
 There is a possibility that future releases of Unity need specific WebGL support. So I've give the option to pass your Unity Version so if some special treatment is needed, I exactly know which patches I should apply to your Unity project. 
 
-See the [UnityVersions.ts](https://github.com/jeffreylanters/react-unity-webgl/blob/master/source/declarations/UnityVersion.ts) file to all the available options. An implementation could look something like:
+See the [UnityVersions.ts](https://github.com/elraccoone/react-unity-webgl/blob/master/source/declarations/UnityVersion.ts) file to all the available options. An implementation could look something like:
 
 ```js
 let unityContent = new UnityContent(
