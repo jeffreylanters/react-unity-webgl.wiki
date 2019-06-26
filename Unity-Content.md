@@ -13,7 +13,7 @@ let unityContent = new UnityContent(
 
 ## Adding events
 
-You can add event system to each Unity Content object. These events can listen to events emitted by your Unity applications JSLib or by any of the [Build in events](https://github.com/elraccoone/react-unity-webgl/wiki/Communication-Guide#build-in-events). Click [here](https://github.com/elraccoone/react-unity-webgl/wiki/Communication-Guide) to learn more about event system. An implementation could look something like:
+You can add event system to each Unity Content object. These events can listen to events emitted by your Unity applications JSLib or by any of the [Build in events](https://github.com/elraccoone/react-unity-webgl/wiki/Built-in-events). Click [here](https://github.com/elraccoone/react-unity-webgl/wiki/Communication-Guide) to learn more about event system. An implementation could look something like:
 
 ```js
 unityContent.on("GameOver", score => {
