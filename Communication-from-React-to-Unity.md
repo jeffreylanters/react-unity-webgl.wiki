@@ -5,20 +5,22 @@
 // component and importing the libraries!
 
 import React from "react";
-import Unity, { UnityContent } from "react-unity-webgl";
+import Unity, { UnityContext } from "react-unity-webgl";
 
 export class App extends React.Component {
   constructor(props) {
     super(props);
 
-    // Next up create a new Unity Content object to 
+    // Next up create a new UnityContext object to 
     // initialise and define your WebGL build. The 
     // paths are relative from your index file.
 
-    this.unityContent = new UnityContent(
-      "MyGame/Build.json",
-      "MyGame/UnityLoader.js"
-    );
+    this.unityContext = new unityContext({
+      loaderUrl: "build/myunityapp.loader.js",
+      dataUrl: "build/myunityapp.data",
+      frameworkUrl: "build/myunityapp.framework.js",
+      codeUrl: "build/myunityapp.wasm"
+    });
   }
 
   // create a new function for our button to send a
@@ -30,7 +32,7 @@ export class App extends React.Component {
     // named "SpawnController" to the public method
     // "SpawnEnemies" with a value of "10".
 
-    this.unityContent.send(
+    this.unityContext.send(
       "SpawnController", 
       "SpawnEnemies", 
       10
@@ -40,13 +42,13 @@ export class App extends React.Component {
   render() {
 
     // Finally render the Unity component and pass 
-    // the Unity content through the props. And create
+    // the Unity context through the props. And create
     // a button to handle the click event.
 
     return (
       <div>
         <button onClick={this.onClick.bind(this)}>Spawn!</button>
-        <Unity unityContent={this.unityContent} />
+        <Unity unityContext={this.unityContext} />
       </div>
     );
   }
