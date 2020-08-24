@@ -5,27 +5,29 @@
 // component and importing the libraries!
 
 import React from "react";
-import Unity, { UnityContent } from "react-unity-webgl";
+import Unity, { UnityContext } from "react-unity-webgl";
 
 export class App extends React.Component {
   constructor(props) {
     super(props);
 
-    // Next up create a new Unity Content object to 
+    // Next up create a new Unity Context object to 
     // initialise and define your WebGL build. The 
     // paths are relative from your index file.
 
-    this.unityContent = new UnityContent(
-      "MyGame/Build.json",
-      "MyGame/UnityLoader.js"
-    );
+    this.unityContext = new unityContext({
+      loaderUrl: "build/myunityapp.loader.js",
+      dataUrl: "build/myunityapp.data",
+      frameworkUrl: "build/myunityapp.framework.js",
+      codeUrl: "build/myunityapp.wasm"
+    });
 
     // Create a new listener for our Unity Events.
     // We're going to call this event "GameOver" and
     // pass the score to the listener. The second
     // parameter will be a function.
 
-    this.unityContent.on("GameOver", score => {
+    this.unityContext.on("GameOver", score => {
 
       // Now we can use the score to for example
       // display it on our React app.
@@ -40,9 +42,9 @@ export class App extends React.Component {
   render() {
 
     // Finally render the Unity component and pass 
-    // the Unity content through the props.
+    // the Unity context through the props.
 
-    return <Unity unityContent={this.unityContent} />;
+    return <Unity unityContext={this.unityContext} />;
   }
 }
 ```
