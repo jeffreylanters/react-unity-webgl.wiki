@@ -1,8 +1,7 @@
 <img src="https://raw.githubusercontent.com/elraccoone/react-unity-webgl/master/.github/WIKI/logo.png" width="100%"></br></br>
 
 [Quick Start Guide](https://github.com/elraccoone/react-unity-webgl/wiki/Quick-Start-Guide)<br/>
-[Communication Guide](https://github.com/elraccoone/react-unity-webgl/wiki/Communication-Guide)<br/>
-[Built-in events](https://github.com/elraccoone/react-unity-webgl/wiki/Built-in-events)
+[Communication](https://github.com/elraccoone/react-unity-webgl/wiki/Communication)<br/>
 
 Object References
 
