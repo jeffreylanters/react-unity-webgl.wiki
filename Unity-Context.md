@@ -5,7 +5,7 @@ When rendering a [Unity Component](https://github.com/elraccoone/react-unity-web
 Creating a UnityContext object is simple, just create a new UnityContext model and pass your [UnityConfig](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Config) with it.
 
 ```js
-let unityContext = new unityContext({
+let unityContext = new UnityContext({
   loaderUrl: "build/myunityapp.loader.js",
   dataUrl: "build/myunityapp.data",
   frameworkUrl: "build/myunityapp.framework.js",
