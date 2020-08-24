@@ -1,8 +1,4 @@
-The Unity Component renders your Unity Player. The player can be set-up with a [UnityContext](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context) object. This allows you to create multiple Unity components all over your application and control them individually.
-
-## Assigning the Unity Context
-
-Once you've created your [Unity Context](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context) you can pass it on the props of your Unity Component. See the object reference for further details. An implementation should look something like:
+The Unity Component renders your Unity Player. The player can be set-up with a [UnityContext](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context) object. This allows you to create multiple Unity components all over your application and control them individually. Once you've created your [Unity Context](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context) you can pass it on the props of your Unity Component. See the object reference for further details. An implementation should look something like:
 
 ```jsx
 <Unity unityContext={unityContext} />
