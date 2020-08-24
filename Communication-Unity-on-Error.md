@@ -4,22 +4,24 @@
 
 ```js
 import React from "react";
-import Unity, { UnityContent } from "react-unity-webgl";
+import Unity, { UnityContext } from "react-unity-webgl";
 
 export class App extends React.Component {
   constructor(props) {
     super(props);
 
-    this.unityContent = new UnityContent(
-      "MyGame/Build.json",
-      "MyGame/UnityLoader.js"
-    );
+    this.unityContext = new unityContext({
+      loaderUrl: "build/myunityapp.loader.js",
+      dataUrl: "build/myunityapp.data",
+      frameworkUrl: "build/myunityapp.framework.js",
+      codeUrl: "build/myunityapp.wasm"
+    });
 
     // Create a new listener for our error Event.
     // When the Unity player actual project ran 
     // into an error, it will be thrown here.
 
-    this.unityContent.on("error", message => {
+    this.unityContext.on("error", message => {
 
       // Now we can use the error to for example
       // display it on our React app.
@@ -34,14 +36,14 @@ export class App extends React.Component {
   render() {
 
     // Finally render the Unity component and pass 
-    // the Unity content through the props. Along
+    // the Unity context through the props. Along
     // with a error display for when one occurred.
 
     return (
       <div>
         {this.state.hasError === true
           ? <div>{this.state.errorMessage}</div>
-          : <Unity unityContent={this.unityContent} />
+          : <Unity unityContext={this.unityContext} />
         }
       </div>
     );
