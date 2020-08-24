@@ -14,5 +14,4 @@ Object References
 Other
 
 - [Java- to UnityScript types](https://github.com/elraccoone/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)
-- [TypeScript JavaScript](https://github.com/elraccoone/react-unity-webgl/wiki/Typescript-Javascript)
 - [Contribution/Development](https://github.com/elraccoone/react-unity-webgl/wiki/Contribution-and-Development)
