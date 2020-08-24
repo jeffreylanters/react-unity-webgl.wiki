@@ -6,7 +6,7 @@ Welcome to the React Unity WebGL documentation. **I'm happy to announce version 
 
 **&Lt;**
 [**Quick Start Guide**](https://github.com/elraccoone/react-unity-webgl/wiki/Quick-Start-Guide) &middot;
-[**Communication Guide**](https://github.com/elraccoone/react-unity-webgl/wiki/Communication-Guide) &middot;
+[**Communication**](https://github.com/elraccoone/react-unity-webgl/wiki/Communication) &middot;
 [**Buy me a Coffee**](https://paypal.me/jeffreylanters)
 **&Gt;**
 
