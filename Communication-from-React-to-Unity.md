@@ -15,7 +15,7 @@ export class App extends React.Component {
     // initialise and define your WebGL build. The 
     // paths are relative from your index file.
 
-    this.unityContext = new unityContext({
+    this.unityContext = new UnityContext({
       loaderUrl: "build/myunityapp.loader.js",
       dataUrl: "build/myunityapp.data",
       frameworkUrl: "build/myunityapp.framework.js",
