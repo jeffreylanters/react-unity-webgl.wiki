@@ -1,7 +1,7 @@
 When creating a [UnityContext](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context) object, a UnityConfig should be passing along. This object contain configuration for Unity to start your application your content. A minimal implementation should look something like:
 
 ```js
-let unityContext = new unityContext({
+let unityContext = new UnityContext({
   loaderUrl: "build/myunityapp.loader.js",
   dataUrl: "build/myunityapp.data",
   frameworkUrl: "build/myunityapp.framework.js",
@@ -14,7 +14,7 @@ let unityContext = new unityContext({
 The module object will overwrite the Unity modules. An implementation should look something like:
 
 ```js
-let unityContext = new unityContext({
+let unityContext = new UnityContext({
   loaderUrl: "build/myunityapp.loader.js",
   dataUrl: "build/myunityapp.data",
   frameworkUrl: "build/myunityapp.framework.js",
@@ -28,7 +28,7 @@ let unityContext = new unityContext({
 The streaming assets url defines a the location for the assets to be streamed from. An implementation should look something like:
 
 ```js
-let unityContext = new unityContext({
+let unityContext = new UnityContext({
   loaderUrl: "build/myunityapp.loader.js",
   dataUrl: "build/myunityapp.data",
   frameworkUrl: "build/myunityapp.framework.js",
@@ -42,7 +42,7 @@ let unityContext = new unityContext({
 The company name could be set for the application to use. An implementation should look something like:
 
 ```js
-let unityContext = new unityContext({
+let unityContext = new UnityContext({
   loaderUrl: "build/myunityapp.loader.js",
   dataUrl: "build/myunityapp.data",
   frameworkUrl: "build/myunityapp.framework.js",
@@ -56,7 +56,7 @@ let unityContext = new unityContext({
 The product name could be set for the application to use. An implementation should look something like:
 
 ```js
-let unityContext = new unityContext({
+let unityContext = new UnityContext({
   loaderUrl: "build/myunityapp.loader.js",
   dataUrl: "build/myunityapp.data",
   frameworkUrl: "build/myunityapp.framework.js",
@@ -70,7 +70,7 @@ let unityContext = new unityContext({
 The product version could be set for the application to use. An implementation should look something like:
 
 ```js
-let unityContext = new unityContext({
+let unityContext = new UnityContext({
   loaderUrl: "build/myunityapp.loader.js",
   dataUrl: "build/myunityapp.data",
   frameworkUrl: "build/myunityapp.framework.js",
