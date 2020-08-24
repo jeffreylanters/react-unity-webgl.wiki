@@ -1,4 +1,4 @@
-When rendering an [Unity Component](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Component), you have to specify which Unity build to run within the context. To do so you have to create an Unity Content object. Within the object you can specify various parameters to tell the component how to render, what to render and how to handle events.
+When rendering a [Unity Component](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Component), you have to specify which Unity build to run within the context. To do so you have to create an Unity Content object. Within the object you can specify various parameters to tell the component how to render, what to render and how to handle events.
 
 ## New UnityContent
 
