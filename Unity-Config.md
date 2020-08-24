@@ -1,65 +1,81 @@
-When creating an [Unity Content](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Content) object, a third optional parameters is reserved for an Unity Config object. This object contains additional configuration for your content. An implementation could look something like:
+When creating a [UnityContext](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context) object, a UnityConfig should be passing along. This object contain configuration for Unity to start your application your content. A minimal implementation should look something like:
 
 ```js
-let unityContent = new UnityContent(
-  "MyGame/Build.json",
-  "MyGame/UnityLoader.js", {
-    ...
-  }
-);
+let unityContext = new unityContext({
+  loaderUrl: "build/myunityapp.loader.js",
+  dataUrl: "build/myunityapp.data",
+  frameworkUrl: "build/myunityapp.framework.js",
+  codeUrl: "build/myunityapp.wasm"
+});
 ```
 
 ## Modules
 
-The module object will overwrite the Unity modules. An implementation could look something like:
+The module object will overwrite the Unity modules. An implementation should look something like:
 
 ```js
-let unityContent = new UnityContent(
-  "MyGame/Build.json",
-  "MyGame/UnityLoader.js", {
-    modules: {
-      ...
-    }
-  }
-);
+let unityContext = new unityContext({
+  loaderUrl: "build/myunityapp.loader.js",
+  dataUrl: "build/myunityapp.data",
+  frameworkUrl: "build/myunityapp.framework.js",
+  codeUrl: "build/myunityapp.wasm",
+  module: { /* ... */ }
+});
 ```
 
-## Adjust On Window Resize
-**`since 7.0.6`** Since the Unity canvas itself does not respond to the resizing of it's container the Unity component will do this for you. The canvas will be adjusted to the size of the parent element when the window is resized. Adjusting on window resize is turned on by default.
+## Streaming Assets URL
+
+The streaming assets url defines a the location for the assets to be streamed from. An implementation should look something like:
 
 ```js
-let unityContent = new UnityContent(
-  "MyGame/Build.json",
-  "MyGame/UnityLoader.js", {
-    adjustOnWindowResize: true 
-  }
-);
+let unityContext = new unityContext({
+  loaderUrl: "build/myunityapp.loader.js",
+  dataUrl: "build/myunityapp.data",
+  frameworkUrl: "build/myunityapp.framework.js",
+  codeUrl: "build/myunityapp.wasm",
+  streamingAssetsUrl: "build/streamingAssets/"
+});
 ```
 
-## Unity Version
+## Meta Company Name
 
-There is a possibility that future releases of Unity need specific WebGL support. So I've give the option to pass your Unity Version so if some special treatment is needed, I exactly know which patches I should apply to your Unity project. 
-
-See the [UnityVersions.ts](https://github.com/elraccoone/react-unity-webgl/blob/master/source/declarations/UnityVersion.ts) file to all the available options. An implementation could look something like:
+The company name could be set for the application to use. An implementation should look something like:
 
 ```js
-let unityContent = new UnityContent(
-  "MyGame/Build.json",
-  "MyGame/UnityLoader.js", {
-    unityVersion: "2019.1.5"
-  }
-);
+let unityContext = new unityContext({
+  loaderUrl: "build/myunityapp.loader.js",
+  dataUrl: "build/myunityapp.data",
+  frameworkUrl: "build/myunityapp.framework.js",
+  codeUrl: "build/myunityapp.wasm",
+  companyName: "El Raccoone"
+});
 ```
 
-## ID
+## Meta Product Name
 
-The ID is currently unused but could be used in future releases. An implementation could look something like:
+The product name could be set for the application to use. An implementation should look something like:
 
 ```js
-let unityContent = new UnityContent(
-  "MyGame/Build.json",
-  "MyGame/UnityLoader.js", {
-    id: "MyGame"
-  }
-);
+let unityContext = new unityContext({
+  loaderUrl: "build/myunityapp.loader.js",
+  dataUrl: "build/myunityapp.data",
+  frameworkUrl: "build/myunityapp.framework.js",
+  codeUrl: "build/myunityapp.wasm",
+  productName: "React Unity WebGL"
+});
 ```
+
+## Meta Product Version
+
+The product version could be set for the application to use. An implementation should look something like:
+
+```js
+let unityContext = new unityContext({
+  loaderUrl: "build/myunityapp.loader.js",
+  dataUrl: "build/myunityapp.data",
+  frameworkUrl: "build/myunityapp.framework.js",
+  codeUrl: "build/myunityapp.wasm",
+  productVersion: "8.0.0"
+});
+```
+
