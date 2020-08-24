@@ -7,9 +7,8 @@
 Object References
 
 - [Unity Component](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Component)
-- [Unity Content](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Content)
+- [Unity Context](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context)
 - [Unity Config](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Config)
-- [Unity Loader](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Loader)
 
 Other
 
