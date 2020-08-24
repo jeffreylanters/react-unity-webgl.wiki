@@ -1,1 +1,0 @@
-This page became obsolete, there is not much to say left. React Unity WebGL is completely typed since it is made using TypeScript. Have fun!
