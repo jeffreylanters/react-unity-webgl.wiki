@@ -1,14 +1,16 @@
 When rendering a [Unity Component](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Component), you have to specify which Unity build to run within the context. To do so you have to create an Unity Content object. Within the object you can specify various parameters to tell the component how to render, what to render and how to handle events.
 
-## New UnityContent
+## Creating the Context
 
-The most basic setup contains two strings, a path to the JSON source, and another one to your [Unity Loader](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Loader) JavaScript file. The paths are relative to the index.html file or your project so make sure you'll assign the correctly. An implementation could look something like:
+Creating a UnityContext object is simple, just create a new UnityContext model and pass your [UnityConfig](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Config) with it.
 
 ```js
-let unityContent = new UnityContent(
-  "MyGame/Build.json",
-  "MyGame/UnityLoader.js"
-);
+let unityContext = new unityContext({
+  loaderUrl: "build/myunityapp.loader.js",
+  dataUrl: "build/myunityapp.data",
+  frameworkUrl: "build/myunityapp.framework.js",
+  codeUrl: "build/myunityapp.wasm"
+});
 ```
 
 ## Adding events
@@ -17,10 +19,7 @@ You can add event system to each Unity Content object. These events can listen t
 
 ```js
 unityContent.on("GameOver", score => {
-  this.setState({
-    gameOver: true,
-    score: score
-  });
+  // Do something...
 });
 ```
 
@@ -42,18 +41,4 @@ The Unity content object allows you to enable and disable the fullscreen mode of
 ```js
 unityContent.setFullscreen(true);
 unityContent.setFullscreen(false);
-```
-
-## Optional Config
-
-An optional third overload can contain additional [Unity Config](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Config) object. An implementation could look something like:
-
-```js
-let unityContent = new UnityContent(
-  "MyGame/Build.json",
-  "MyGame/UnityLoader.js", {
-    modules: { },
-    unityVersion: "2019.1"
-  }
-);
 ```
