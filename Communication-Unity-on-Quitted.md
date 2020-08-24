@@ -10,7 +10,7 @@ export class App extends React.Component {
   constructor(props) {
     super(props);
 
-    this.unityContext = new unityContext({
+    this.unityContext = new UnityContext({
       loaderUrl: "build/myunityapp.loader.js",
       dataUrl: "build/myunityapp.data",
       frameworkUrl: "build/myunityapp.framework.js",
