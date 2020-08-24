@@ -4,22 +4,24 @@ On Progress is emitted while the Unity player is being loaded. The parameter con
 
 ```js
 import React from "react";
-import Unity, { UnityContent } from "react-unity-webgl";
+import Unity, { UnityContext } from "react-unity-webgl";
 
 export class App extends React.Component {
   constructor(props) {
     super(props);
 
-    this.unityContent = new UnityContent(
-      "MyGame/Build.json",
-      "MyGame/UnityLoader.js"
-    );
+    this.unityContext = new unityContext({
+      loaderUrl: "build/myunityapp.loader.js",
+      dataUrl: "build/myunityapp.data",
+      frameworkUrl: "build/myunityapp.framework.js",
+      codeUrl: "build/myunityapp.wasm"
+    });
 
     // Create a new listener for our progression Event.
     // While the Unity player is loading, it will
     // constantly keep telling us the progression.
 
-    this.unityContent.on("progress", progression => {
+    this.unityContext.on("progress", progression => {
 
       // Now we can use the progression to for example
       // display it on our React app.
@@ -33,14 +35,14 @@ export class App extends React.Component {
   render() {
 
     // Finally render the Unity component and pass 
-    // the Unity content through the props. Along
+    // the Unity context through the props. Along
     // with a loading progression text to inform
     // the user how fare the app is loaded.
 
     return (
       <div>
         <div>{`Loading ${this.state.progression * 100} percent...`}</div>
-        <Unity unityContent={this.unityContent} />
+        <Unity unityContext={this.unityContext} />
       </div>
     );
   }
