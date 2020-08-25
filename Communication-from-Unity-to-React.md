@@ -1,3 +1,5 @@
+> Keep in mind communication from Unity to React is global, so event listeners with the same name will overwrite one another.
+
 ## JavaScript example:
 
 ```js
