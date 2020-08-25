@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/elraccoone/react-unity-webgl/master/.github/WIKI/logo.png" height="300px"></br>
 
-Welcome to the React Unity WebGL documentation. **I'm happy to announce version 7 of my library finally released!** I've put a lot of work into this library so if you've found any errors feel free to edit the documentation or create a pull request. To learn more about contributing please look at the contribution page on this wiki. Have a great day!
+Welcome to the React Unity WebGL documentation. **I'm happy to announce version 8 of my library finally released!** I've put a lot of work into this library so if you've found any errors feel free to edit the documentation or create a pull request. To learn more about contributing please look at the contribution page on this wiki. Have a great day!
 
 **&Lt;**
 [**Quick Start Guide**](https://github.com/elraccoone/react-unity-webgl/wiki/Quick-Start-Guide) &middot;
