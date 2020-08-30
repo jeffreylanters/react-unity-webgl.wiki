@@ -1,4 +1,4 @@
-When creating a [UnityContext](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context) object, a UnityConfig should be passing along. This object contain configuration for Unity to start your application your content. A minimal implementation should look something like:
+When creating a [Unity Context](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context) object, a Unity Config should be passing along. This object contain configuration for Unity to create your Unity Instance. A minimal implementation should look something like:
 
 ```js
 let unityContext = new UnityContext({
@@ -11,7 +11,7 @@ let unityContext = new UnityContext({
 
 ## Modules
 
-The module object will overwrite the Unity modules. An implementation should look something like:
+The module object will overwrite the Unity Modules. An implementation should look something like:
 
 ```js
 let unityContext = new UnityContext({
