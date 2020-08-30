@@ -3,7 +3,7 @@
 [Quick Start Guide](https://github.com/elraccoone/react-unity-webgl/wiki/Quick-Start-Guide)<br/>
 [Communication](https://github.com/elraccoone/react-unity-webgl/wiki/Communication)<br/>
 
-Object References
+References
 
 - [Unity Component](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Component)
 - [Unity Context](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context)
