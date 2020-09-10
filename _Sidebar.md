@@ -9,7 +9,5 @@ References
 - [Unity Context](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context)
 - [Unity Config](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Config)
 
-Other
-
-- [Java- to UnityScript types](https://github.com/elraccoone/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)
-- [Contribution/Development](https://github.com/elraccoone/react-unity-webgl/wiki/Contribution-and-Development)
+[Java- to UnityScript types](https://github.com/elraccoone/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)
+[Contribution/Development](https://github.com/elraccoone/react-unity-webgl/wiki/Contribution-and-Development)
