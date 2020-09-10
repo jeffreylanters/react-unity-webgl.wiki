@@ -3,11 +3,11 @@
 [Quick Start Guide](https://github.com/elraccoone/react-unity-webgl/wiki/Quick-Start-Guide)<br/>
 [Communication](https://github.com/elraccoone/react-unity-webgl/wiki/Communication)<br/>
 
-[Java- to UnityScript types](https://github.com/elraccoone/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)<br/>
-[Contribution and Development](https://github.com/elraccoone/react-unity-webgl/wiki/Contribution-and-Development)<br/>
-
 References
 
 - [Unity Component](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Component)
 - [Unity Context](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Context)
 - [Unity Config](https://github.com/elraccoone/react-unity-webgl/wiki/Unity-Config)
+
+[Java- to UnityScript types](https://github.com/elraccoone/react-unity-webgl/wiki/JavaScript-to-UnityScript-types)<br/>
+[Contribution and Development](https://github.com/elraccoone/react-unity-webgl/wiki/Contribution-and-Development)<br/>
