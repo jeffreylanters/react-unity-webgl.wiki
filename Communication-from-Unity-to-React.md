@@ -89,11 +89,19 @@ public class GameController : MonoBehaviour {
   [DllImport("__Internal")]
   private static extern void GameOver (int score);
 
-  // Then create a function that is going to trigger
+  // Then create a method that is going to invoke
   // the imported function from our JSLib.
 
   public void GameOver (int score) {
-    GameOver (score);
+
+    // Prevent invoking when the Application is not running
+    // in the WebGL environment, e.g The Unity Editor.
+
+    if (Application.platform == RuntimePlatform.WebGLPlayer) {
+
+      // Invoking the imported function from our JSLib!
+
+      GameOver (score);
   }
 }
 ```
