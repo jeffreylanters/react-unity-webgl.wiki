@@ -23,3 +23,11 @@ You can add an optional class name to the Unity component. The class name attrib
 ```jsx
 <Unity unityContext={unityContext} className="my-unity-app" />
 ```
+
+### TabIndex
+
+The tabIndex of the element. Mitigates the issue that once WebGL is loaded, the keyboard is captured and HTML inputs are not reacting to keyboard strokes anymore.
+
+```jsx
+<Unity unityContext={unityContext} tabIndex={1} />
+```
