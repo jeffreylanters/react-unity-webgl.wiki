@@ -1,4 +1,4 @@
-On Progress is emitted when the Unity player is loaded.
+On Loaded is emitted when the Unity player is loaded.
 
 ## JavaScript Example
 
