@@ -1,4 +1,4 @@
-On Progress is emitted while the Unity player is quitted.
+On Quitted is emitted while the Unity player is quitted.
 
 ## JavaScript Example
 
