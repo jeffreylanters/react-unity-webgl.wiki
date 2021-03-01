@@ -24,6 +24,14 @@ You can add an optional class name to the Unity component. The class name attrib
 <Unity unityContext={unityContext} className="my-unity-app" />
 ```
 
+### Device Pixel Ratio
+
+The Canvas can appear too blurry on retina screens. The device pixel ratio determines how much extra pixel density should be added to allow for a sharper image.
+
+```jsx
+<Unity unityContext={unityContext} devicePixelRatio={2} />
+```
+
 ### TabIndex
 
 The tabIndex of the element. Mitigates the issue that once WebGL is loaded, the keyboard is captured and HTML inputs are not reacting to keyboard strokes anymore.
